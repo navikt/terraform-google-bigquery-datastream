@@ -61,6 +61,8 @@ The `locals` block in `main.tf` derives most resource names from
 
 ## Rules
 
+- Do not create or switch branches or worktrees, or create commits, unless the
+  user explicitly requests it.
 - When you change variable names or default values, update `README.md` in the
   same change. Consumers read the defaults there.
 - Do not create the database user, the publication or the replication slot in
